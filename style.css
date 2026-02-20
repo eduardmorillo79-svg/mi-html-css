@@ -1,93 +1,133 @@
-/* ===== ESTILOS GENERALES ===== */
+/* ===== GENERAL ===== */
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #0f0f0f; /* Fondo negro */
-    color: #f1f1f1; /* Texto claro para contraste */
     margin: 0;
-    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f172a;
+    color: #f1f5f9;
 }
 
-/* ===== CONTENEDOR PRINCIPAL ===== */
-
-main {
-    max-width: 900px;
-    margin: 40px auto;
-    background: #1a1a1a; /* Gris oscuro elegante */
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0px 10px 25px rgba(0,0,0,0.5);
+.layout {
+    display: flex;
+    min-height: 100vh;
 }
 
-/* ===== HEADER ===== */
+/* ===== SIDEBAR ===== */
 
-header {
-    background: linear-gradient(90deg, #0a3d62, #1e90ff);
-    color: white;
+.sidebar {
+    width: 320px;
+    background: #111827;
+    padding: 40px 25px;
+    border-right: 2px solid #1e3a8a;
+}
+
+.perfil {
     text-align: center;
-    padding: 30px 20px;
-}
-
-header h1 {
-    margin: 0;
-}
-
-header p {
-    margin-top: 10px;
-}
-
-/* ===== SECCIONES ===== */
-
-section {
     margin-bottom: 40px;
 }
 
-h2 {
-    color: #4da3ff; /* Azul más brillante para fondo oscuro */
-    border-bottom: 3px solid #1e90ff;
+.perfil img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #2563eb;
+}
+
+.perfil h2 {
+    margin-top: 15px;
+    color: #3b82f6;
+}
+
+.bloque {
+    margin-bottom: 30px;
+}
+
+.bloque h3 {
+    border-bottom: 2px solid #2563eb;
     padding-bottom: 5px;
+    margin-bottom: 15px;
 }
 
-h3 {
-    color: #74b9ff;
+/* ===== CONTENIDO ===== */
+
+.contenido {
+    flex: 1;
+    padding: 60px;
+    background: #1e293b;
 }
 
-/* ===== LISTA ===== */
+section {
+    margin-bottom: 50px;
+}
 
-ul {
-    background-color: #222; /* Fondo oscuro para lista */
+h1 {
+    color: #3b82f6;
+    margin-bottom: 15px;
+    border-left: 5px solid #2563eb;
+    padding-left: 10px;
+}
+
+/* ===== TARJETAS ===== */
+
+.card {
+    background: #0f172a;
     padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #1e3a8a;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #3b82f6;
+}
+
+.card span {
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+/* ===== BARRAS ===== */
+
+.barra {
+    width: 100%;
+    height: 8px;
+    background: #1e293b;
     border-radius: 10px;
+    margin-bottom: 15px;
 }
 
-li {
-    margin-bottom: 8px;
-    transition: 0.3s;
-}
-
-li:hover {
-    color: #1e90ff;
-    transform: translateX(5px);
-}
-
-/* ===== IMAGEN ===== */
-
-img {
-    border-radius: 15px;
-    box-shadow: 0px 5px 15px rgba(0,0,0,0.6);
-    transition: 0.3s;
-}
-
-img:hover {
-    transform: scale(1.05);
+.progreso {
+    height: 8px;
+    background: #2563eb;
+    border-radius: 10px;
 }
 
 /* ===== FOOTER ===== */
 
 footer {
     text-align: center;
-    background-color: #0a3d62;
-    color: white;
-    padding: 15px;
-    margin-top: 40px;
+    padding: 20px;
+    background: #111827;
+    border-top: 2px solid #1e3a8a;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 900px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 2px solid #1e3a8a;
+    }
+
+    .contenido {
+        padding: 30px;
+    }
 }

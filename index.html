@@ -1,52 +1,104 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
+    <title>HV- Eduard Morillo</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<link rel="stylesheet" href="style.css">
 
-    <h2>Presentacion</h2>
-    <p>Nombre: Eduard Alfonzo Morillo Fierro</p>
-    <p>Titulo: Estudiante Instituto I3 </p>
-    <img src="img.jpeg" width="500px" alt="250px"> 
-    
-    <br>
+<body>
 
-    <h2>Perfil Profesional</h2>
-    <p>Estudiante del Instituto I3, actualmente en formación como Técnico en Plataformas Tecnológicas y Aplicaciones, con interés en el desarrollo, soporte y optimización de soluciones tecnológicas. Cuento con conocimientos básicos en Excel y en lenguaje HTML, lo que me permite gestionar información y comprender la estructura de páginas web.
-    Me caracterizo por ser una persona responsable, analítica y con disposición para el aprendizaje continuo, enfocada en fortalecer mis habilidades técnicas y aportar soluciones eficientes en entornos tecnológicos.</p>
-    
-    
-    <br>
+<div class="layout">
 
-    <H2>Habilidades</H2>
-    <ul>
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
 
-    <li>Soporte IT</li>    
-    <li>Administración de Microsoft 365</li>
-    <li>Sistema Operativo Linux</li>
-    <li>Configuración de redes</li>
-    <li>Configuración de cámaras de seguridad</li>
-    <li>Manejo básico de Excel</li>
-    <li>Conocimientos básicos en HTML</li>
+        <div class="perfil">
+            <img src="img.jpeg" alt="Foto Eduard">
+            <h2>Eduard A. Morillo</h2>
+            <p>Técnico en Plataformas Tecnológicas</p>
+        </div>
 
-    </ul>
+        <div class="bloque">
+            <h3>Contacto</h3>
+            <p>📧 morillofierroeduardalfonzo@gmail.com</p>
+            <p>📍 Bogotá, Colombia</p>
+        </div>
 
-    <h3>Formación o experiencia</h3>
-    <P>Actualmente soy estudiante Técnico Laboral en Plataformas Tecnológicas y Aplicaciones. Durante mi proceso de formación y experiencia laboral, me he desempeñado en el área de Soporte IT, brindando apoyo a usuarios y colaboradores en la administración y manejo de sistemas de información corporativos.
-        Cuento con experiencia en la administración de Microsoft 365, incluyendo Outlook, Teams, OneDrive, Exchange, Azure y Active Directory, así como en la gestión y aplicación de licenciamiento, configuración de roles y permisos y aplicación de principios de seguridad de la información. También realizo mantenimiento de equipos portátiles y dispositivos móviles, y superviso la infraestructura tecnológica de salas de reuniones, asegurando el correcto funcionamiento de los equipos y recursos tecnológicos corporativos.</P>
+        <div class="bloque">
+            <h3>Habilidades Técnicas</h3>
 
-    <H3>Titulo Academico</H3>
-    <p>Bachiller</p>
+            <p>Microsoft 365</p>
+            <div class="barra"><div class="progreso" style="width:90%"></div></div>
 
+            <p>Soporte IT</p>
+            <div class="barra"><div class="progreso" style="width:85%"></div></div>
 
-    <h2>Contacto</h2>
+            <p>Linux</p>
+            <div class="barra"><div class="progreso" style="width:70%"></div></div>
 
-    <p>Correo: morillofierroeduardalfonzo@gmail.com</p>
-    <p>13/02/2026</p>
+            <p>Redes</p>
+            <div class="barra"><div class="progreso" style="width:75%"></div></div>
 
+            <p>HTML</p>
+            <div class="barra"><div class="progreso" style="width:65%"></div></div>
+
+        </div>
+
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido">
+
+        <section>
+            <h1>Perfil Profesional</h1>
+            <p>
+                Estudiante del Instituto I3 en formación como Técnico en Plataformas Tecnológicas y Aplicaciones.
+                Con experiencia en Soporte IT y administración de sistemas de información corporativos.
+                Manejo de Microsoft 365 (Outlook, Teams, OneDrive, Exchange, Azure y Active Directory),
+                configuración de roles, licenciamiento y principios de seguridad de la información.
+                Me caracterizo por ser analítico, responsable y orientado a la mejora continua.
+            </p>
+        </section>
+
+        <section>
+            <h1>Experiencia</h1>
+
+            <div class="card">
+                <h4>Soporte IT Corporativo</h4>
+                <span>Instituto I3</span>
+                <p>
+                    Administración y soporte de usuarios, gestión de licencias,
+                    mantenimiento de equipos portátiles y dispositivos móviles,
+                    supervisión de infraestructura tecnológica y salas de reuniones.
+                </p>
+            </div>
+
+        </section>
+
+        <section>
+            <h1>Formación Académica</h1>
+
+            <div class="card">
+                <h4>Técnico en Plataformas Tecnológicas y Aplicaciones</h4>
+                <span>En curso</span>
+            </div>
+
+            <div class="card">
+                <h4>Bachiller</h4>
+                <span>2023</span>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<footer>
+    © 2026 - Eduard Alfonzo Morillo Fierro
+</footer>
 
 </body>
 </html>
