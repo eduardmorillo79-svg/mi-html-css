@@ -1,0 +1,93 @@
+/* ===== ESTILOS GENERALES ===== */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f0f0f; /* Fondo negro */
+    color: #f1f1f1; /* Texto claro para contraste */
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #1a1a1a; /* Gris oscuro elegante */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.5);
+}
+
+/* ===== HEADER ===== */
+
+header {
+    background: linear-gradient(90deg, #0a3d62, #1e90ff);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+/* ===== SECCIONES ===== */
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #4da3ff; /* Azul más brillante para fondo oscuro */
+    border-bottom: 3px solid #1e90ff;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #74b9ff;
+}
+
+/* ===== LISTA ===== */
+
+ul {
+    background-color: #222; /* Fondo oscuro para lista */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+li:hover {
+    color: #1e90ff;
+    transform: translateX(5px);
+}
+
+/* ===== IMAGEN ===== */
+
+img {
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.6);
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    text-align: center;
+    background-color: #0a3d62;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}
